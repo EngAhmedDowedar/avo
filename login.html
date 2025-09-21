@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="h-full">
+<head>
+    <meta charset="UTF-8" />
+    <title>تسجيل الدخول - نظام الأفوكاتو</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+          integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: 'Almarai', sans-serif;
+            background: linear-gradient(135deg, #f9f6f2 0%, #f3ece6 100%);
+        }
+        .form-container {
+            background-color: white;
+            border: 1px solid #eadfd6;
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
+        }
+        .form-input {
+            border: 1px solid #eadfd6;
+            background-color: #f8f2ec;
+        }
+        .form-input:focus {
+            border-color: #c9a227;
+            box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.25);
+        }
+    </style>
+</head>
+<body class="h-full flex items-center justify-center p-4">
+    <div class="form-container w-full max-w-md p-8 rounded-2xl">
+        <div class="flex flex-col items-center justify-center mb-6">
+            <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-3"
+                 style="background:linear-gradient(145deg,#c9a227,#e6c875); box-shadow:0 6px 18px -6px rgba(201,162,39,.55);">
+                <i class="fas fa-scale-balanced text-[#3a271d] text-3xl"></i>
+            </div>
+            <h1 class="text-3xl font-extrabold text-[#2e1e16]">تسجيل الدخول</h1>
+            <p class="text-sm text-center text-[#6d5648] mt-2">
+                ادخل بياناتك للوصول إلى لوحة التحكم
+            </p>
+        </div>
+
+        <form action="login.php" method="POST" class="space-y-6">
+            <div>
+                <label for="email" class="block text-sm font-medium text-[#4a3124] mb-2">
+                    البريد الإلكتروني
+                </label>
+                <input type="email" id="email" name="email"
+                       class="form-input w-full px-4 py-2 rounded-xl focus:outline-none transition"
+                       placeholder="example@avocato.com" required>
+            </div>
+            <div>
+                <label for="password" class="block text-sm font-medium text-[#4a3124] mb-2">
+                    كلمة المرور
+                </label>
+                <input type="password" id="password" name="password"
+                       class="form-input w-full px-4 py-2 rounded-xl focus:outline-none transition"
+                       placeholder="••••••••" required>
+            </div>
+            <button type="submit"
+                    class="w-full text-white bg-gradient-to-br from-[#704b38] to-[#896047] py-3 rounded-xl font-bold transition hover:from-[#5c3d2e] hover:to-[#704b38] focus:outline-none focus:ring-4 focus:ring-[#c69676]/50">
+                تسجيل الدخول
+            </button>
+        </form>
+        <p class="text-center text-xs text-[#6d5648] mt-6">
+            © 2025 نظام الأفوكاتو - جميع الحقوق محفوظة
+        </p>
+    </div>
+</body>
+</html>
